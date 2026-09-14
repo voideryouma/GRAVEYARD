@@ -1,34 +1,25 @@
-GRAVEYARD
-POLITIQUE DE CONFIDENTIALITE
-Derniere mise a jour : 7 juin 2026
+GRAVEYARD - POLITIQUE DE CONFIDENTIALITÉ
+Dernière mise à jour : 15 septembre 2026
 
-
-COLLECTE DE DONNEES
-GRAVEYARD ne collecte, ne stocke et ne transmet aucune donnee personnelle.
-
+COLLECTE DE DONNÉES
+GRAVEYARD ne collecte, ne stocke et ne transmet aucune donnée personnelle. Aucune information ne quitte votre appareil.
 
 STOCKAGE LOCAL
-Toutes les donnees de l'application (habitudes, historique, parametres) sont stockees exclusivement sur votre appareil via le stockage local du navigateur (localStorage). Ces donnees ne quittent jamais votre appareil.
-
+Toutes vos données (habitudes, historique, progression, paramètres) sont stockées exclusivement sur votre appareil, dans le stockage privé de l'application. Elles ne quittent jamais votre appareil et sont supprimées si vous désinstallez l'application.
 
 COOKIES ET TRACKING
-Aucun cookie n'est utilise.
-Aucun outil d'analytics ou de tracking (Google Analytics, Facebook Pixel, etc.).
-Aucun service tiers n'a acces a vos donnees.
+Aucun cookie. Aucun outil d'analyse ou de suivi. Aucun service tiers n'a accès à vos données.
 
-NOTIFICATIONS (ANDROID)
-La version Android peut envoyer des notifications de rappel quotidien. Ces notifications sont generees localement par WorkManager et ne necessitent aucun envoi de donnees vers un serveur.
+NOTIFICATIONS
+L'application peut envoyer des rappels pour vos habitudes. Ces notifications sont générées localement et n'impliquent aucun envoi de données vers un serveur.
 
+PERMISSIONS
+POST_NOTIFICATIONS : nécessaire pour afficher les rappels (avec votre consentement).
 
-PERMISSIONS ANDROID
-INTERNET : necessaire pour charger le site web dans la WebView.
-POST_NOTIFICATIONS : necessaire pour les rappels quotidiens (avec votre consentement).
-
-SUPPRESSION DES DONNEES
-Vous pouvez supprimer toutes vos donnees a tout moment depuis l'onglet OPTIONS > TOUT SUPPRIMER. Vous pouvez aussi effacer les donnees du site via les parametres de votre navigateur.
-
+SUPPRESSION DES DONNÉES
+Vous pouvez supprimer toutes vos données à tout moment depuis les paramètres de l'application. Désinstaller l'application efface définitivement toutes les données locales.
 
 CONTACT
 Pour toute question : voideryouma@gmail.com
 
-Application developpee par Eryouma
+Application développée par Eryouma
